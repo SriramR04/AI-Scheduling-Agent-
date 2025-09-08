@@ -1,0 +1,7 @@
+apscheduler
+openpyxl
+pandas
+streamlit
+langchain
+openai
+python-dotenv
